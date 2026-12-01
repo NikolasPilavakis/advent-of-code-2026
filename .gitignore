@@ -1,0 +1,13 @@
+# .gitignore
+
+.env
+
+/.bundle
+/vendor
+*.log
+*.gem
+.DS_Store
+
+.ruby-lsp
+
+spec/examples.txt
