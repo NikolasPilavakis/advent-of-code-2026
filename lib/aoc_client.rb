@@ -46,7 +46,7 @@ module AOCClient
 				"Cookie" => "session=#{session}"
 			}
 
-			response = HTTParty.get(url, headers: headers, debug_output: $stdout)
+			response = HTTParty.get(url, headers: headers)
 
 			unless response.success?
 				puts "Response Code: #{response.code}"

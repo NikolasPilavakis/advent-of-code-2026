@@ -2,7 +2,7 @@
 
 source "https://rubygems.org"
 
-ruby "3.4.1"
+ruby "4.0.10"
 
 group :development, :test do
 	gem "rspec"
